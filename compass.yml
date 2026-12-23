@@ -1,0 +1,16 @@
+name: skip-android-bridge
+id: ari:cloud:compass:433f2c52-baf3-4040-bf96-3fd09bf998da:component/c10a88dc-15a4-484b-b7c7-f1c56f373c78/31a19151-004b-4cad-9cdc-a54ff4479e2e
+description: Access to the Android SDK from Swift using SkipBridge
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/MollisWare/skip-android-bridge
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
